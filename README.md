@@ -8,7 +8,7 @@
 
 📍 **Suffolk, UK**
 
-🚀 **Looking forward to my next adventure**
+🚀 **On a mission to fix bad security with [@PrincipleDefence](https://principledefence.com/)**
 
 📐 **Working on projects by night.**
 
